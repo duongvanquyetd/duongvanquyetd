@@ -1,10 +1,11 @@
-<h1 align="center">
+<h1 align="center" style="display:flex">
   👋 Hi, I'm Duong Van Quyet
+  <p align="center">
+  <img style="margin-left:10px" src="https://komarev.com/ghpvc/?username=duongvanquyetd&color=blueviolet&style=flat-square" alt="Profile views" />
+</p>
 </h1>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=duongvanquyetd&color=blueviolet&style=flat-square" alt="Profile views" />
-</p>
+
 
 ---
 
@@ -68,11 +69,15 @@ Currently exploring **Cloud, Docker, and modern architecture**.
 
 ---
 
-## 📈 GitHub Stats
+## 📈 GitHub Stats & Contribution
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=duongvanquyetd&show_icons=true&theme=radical&count_private=true" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=duongvanquyetd&layout=compact&theme=radical" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=duongvanquyetd&theme=react-dark&hide_border=true" />
 </p>
 
 ---
@@ -80,4 +85,3 @@ Currently exploring **Cloud, Docker, and modern architecture**.
 ## 🌟 Fun Fact
 
 > Always learning. Always building. Always leveling up. 💻🚀
-
